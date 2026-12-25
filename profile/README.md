@@ -91,13 +91,13 @@ A program built for PomAROS may therefore not run on another AROS system. If som
 
 ## Windows programs
 
-An experiment to run Windows programs next to AROS ones. Simple ARM64 and x64 programs run; larger applications are still being worked on. These three repositories open later.
+An experiment to run Windows programs next to AROS ones. Simple ARM64 and x64 programs run; larger applications are still being worked on.
 
 | Repository | Its part |
 | --- | --- |
-| wincompat-aros | The whole: plan, the layer between Wine and AROS, tests and results |
-| wine-aros | The AROS changes to Wine, which provides the Windows functions |
-| box64-aros | The AROS changes to Box64, which translates x64 programs for ARM processors |
+| [wincompat-aros](https://github.com/pomaros/wincompat-aros) | The whole: plan, the layer between Wine and AROS, tests and results |
+| [wine-aros](https://github.com/pomaros/wine-aros) | The AROS changes to Wine, which provides the Windows functions |
+| [box64-aros](https://github.com/pomaros/box64-aros) | The AROS changes to Box64, which translates x64 programs for ARM processors |
 
 ## State of the project
 
